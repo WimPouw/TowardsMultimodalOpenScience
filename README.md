@@ -6,6 +6,11 @@ This python notebook runs you through the procedure of taking videos as inputs w
 
 Check out the notebook for direct inspection of the code: https://wimpouw.github.io/TowardsMultimodalOpenScience/Index
 
+# Status and related tools
+Masked-Piper has not been updated since 2022. For more ways to mask video (faces, whole bodies and voices, with several masking strategies), see [MaskAnyone](https://github.com/MaskAnyone/MaskAnyone), from the same group. [MaskBench](https://github.com/maskbench/maskbench) measures how masking changes pose estimates.
+
+Keywords: video de-identification, anonymization, privacy, pose estimation, MediaPipe, multimodal behavioural research.
+
 # Quick run of the tool without coding
 - Install python (e.g., install anaconda) and pip (e.g., 'conda install pip' in your conda command prompt).  <br />
 - Then download the repository  <br />
